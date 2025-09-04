@@ -1,0 +1,89 @@
+* {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+:root {
+  --main-transition: 0.3s;
+  --main-color: #3b5d50;
+  --yellow-color: #f9bf29;
+  --black-color: #2f2f2f;
+  --bg-green: #dce5e4;
+}
+
+*::selection {
+  background-color: var(--yellow-color);
+  color: black;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--black-color);
+  background-color: #d8d8d893;
+  margin: 0;
+  padding: 0;
+}
+/* Modern select dropdown styles */
+select {
+  padding: 10px 16px;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  background: #f8f8f8;
+  color: #333;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+select:focus {
+  border-color: #0078d7;
+  box-shadow: 0 0 0 2px #0078d733;
+}
+
+/* Modern input text styles */
+input[type="number"] {
+  padding: 10px 16px;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  background: #f8f8f8;
+  color: #333;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+input[type="number"]:focus {
+  border: 2px solid #0078d7;
+}
+
+select option {
+  background: #fff;
+  color: #333;
+}
+
+li {
+  list-style: none;
+  padding: 0;
+}
+
+*:focus {
+  outline: none;
+}
+
+a {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.parent {
+  display: grid;
+  row-gap: 15px;
+}
+
+
